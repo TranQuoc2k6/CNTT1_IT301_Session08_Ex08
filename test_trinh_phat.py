@@ -5,7 +5,7 @@ def make(codes):
     p = Player()
     for code in codes:
         p.add_last(code)
-    return p
+    return p 
 
 
 def test_tien_va_lui():
